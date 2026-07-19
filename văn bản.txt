@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Spider-Man</title>
+
+    <!-- ======================================================= -->
+    <!-- ĐÃ CẬP NHẬT ẢNH SPIDER-MAN CHO IPHONE TẠI ĐÂY -->
+    <link rel="apple-touch-icon" href="apple-touch-icon.jpg">
+    <!-- ======================================================= -->
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+        }
+        .container {
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(229, 57, 53, 0.3);
+            border: 2px solid #e53935;
+        }
+        h1 { color: #e53935; }
+        p { color: #ccc; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Ứng dụng Spider-Man Web Clip</h1>
+        <p>Mở bằng Safari trên iPhone -> Bấm Chia sẻ -> "Thêm vào MH chính" để thấy icon Nhện siêu ngầu nhé!</p>
+    </div>
+
+</body>
+</html>
